@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Memory</title>
+<style>body{background:#111;color:#eee;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;padding:30px}.board{display:grid;grid-template-columns:repeat(4,90px);gap:10px;margin:20px 0}.card{width:90px;height:90px;background:#16213e;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:2em;border:2px solid #0f3460}.card.flipped{background:#1a1a40}.card.matched{background:#1b4332;border-color:#4ecca3}button{padding:10px 25px;background:#e94560;color:#fff;border:none;border-radius:5px;cursor:pointer}a{color:#e94560}</style>
+</head><body>
+<h1>Memory</h1><div>Moves: <span id="mv">0</span> | Pairs: <span id="pr">0</span>/8</div>
+<div class="board" id="board"></div><button id="rst">New Game</button>
+<p style="margin-top:15px"><a href="../">Back</a></p>
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script><script src="memory.js"></script>
+</body></html>
