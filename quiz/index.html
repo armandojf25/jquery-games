@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Quiz</title>
+<style>body{background:#111;color:#eee;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;padding:30px}.qbox{background:#16213e;border-radius:12px;padding:30px;max-width:600px;width:100%}.q{font-size:1.2em;margin-bottom:20px}.opts{display:flex;flex-direction:column;gap:10px}.opt{padding:12px;background:#1a1a40;border:2px solid #0f3460;border-radius:8px;cursor:pointer}.opt:hover{background:#0f3460}.opt.ok{background:#1b4332;border-color:#4ecca3}.opt.no{background:#4a1919;border-color:#e94560}#res{display:none;text-align:center}button{padding:10px 25px;background:#e94560;color:#fff;border:none;border-radius:5px;cursor:pointer;margin-top:15px}a{color:#e94560}</style>
+</head><body>
+<h1>Quiz</h1><div id="pg"></div>
+<div class="qbox" id="qb"><div class="q" id="q"></div><div class="opts" id="o"></div></div>
+<div id="res"><h2 id="rt"></h2><button id="ag">Again</button></div>
+<p style="margin-top:20px"><a href="../">Back</a></p>
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script><script src="quiz.js"></script>
+</body></html>
